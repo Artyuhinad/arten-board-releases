@@ -3,11 +3,22 @@
 Доска для macOS: не больше 10 задач, чтобы главное было перед глазами.
 Работает полностью локально, ничего не отправляет в интернет.
 
+![Доска с задачами](screenshots/board.jpg)
+
 ## Скачать
 
 **[Arten Board 1.2 (.dmg)](https://github.com/Artyuhinad/arten-board-releases/releases/latest/download/Arten-Board-1.2.dmg)** · [все версии](https://github.com/Artyuhinad/arten-board-releases/releases)
 
 Нужен macOS 14 (Sonoma) или новее. Подходит для Mac на Apple Silicon и на Intel.
+
+## Скриншоты
+
+| | |
+|---|---|
+| ![Пустая доска](screenshots/empty-board.jpg) | ![Развёрнутая заметка](screenshots/expanded-note.jpg) |
+| Пустая доска с подсказками | Длинная заметка в развёрнутом виде |
+| ![История задач](screenshots/history.jpg) | ![Настройки и цвет доски](screenshots/settings.jpg) |
+| История завершённых задач | Настройки: горячая клавиша и цвет доски |
 
 ## Установка
 
