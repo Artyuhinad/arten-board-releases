@@ -1,0 +1,28 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Arten Board</title>
+        <item>
+            <title>1.3</title>
+            <pubDate>Thu, 17 Dec 2026 23:25:39 +0700</pubDate>
+            <link>https://github.com/Artyuhinad/arten-board-releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.3</sparkle:fullReleaseNotesLink>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Arten Board 1.3</h2>
+<ul>
+  <li>Бэклог: отложенные задачи слева от доски, перетаскивание между доской и бэклогом.</li>
+  <li>Одиннадцатая задача сама уходит в бэклог.</li>
+  <li>Контекст к задаче: детали, ссылки и мысли в развёрнутой карточке.</li>
+  <li>Удаление задач из истории.</li>
+  <li>Новое сочетание по умолчанию: Control + Tab.</li>
+  <li>Автозапуск при входе в macOS включён по умолчанию.</li>
+  <li>Плавное перетаскивание карточек.</li>
+  <li>Обновления прямо из приложения.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.3/Arten-Board-1.3.dmg" length="3201305" type="application/octet-stream" sparkle:edSignature="oo7P5a6UY1O3itdBjI3nE7DXwJsXsMeitBjC9Ar2HF1VW6nEvL7aoJiiRLCLTFF83+PkXp60NlZ8OkiLV4jzAg=="/>
+        </item>
+    </channel>
+</rss>
