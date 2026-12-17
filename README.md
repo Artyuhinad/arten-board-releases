@@ -7,7 +7,7 @@
 
 ## Скачать
 
-**[Arten Board 1.2 (.dmg)](https://github.com/Artyuhinad/arten-board-releases/releases/latest/download/Arten-Board-1.2.dmg)** · [все версии](https://github.com/Artyuhinad/arten-board-releases/releases)
+**[Arten Board 1.3 (.dmg)](https://github.com/Artyuhinad/arten-board-releases/releases/latest/download/Arten-Board-1.3.dmg)** · [все версии](https://github.com/Artyuhinad/arten-board-releases/releases)
 
 Нужен macOS 14 (Sonoma) или новее. Подходит для Mac на Apple Silicon и на Intel.
 
@@ -22,7 +22,7 @@
 
 ## Установка
 
-1. Откройте скачанный `Arten-Board-1.2.dmg`.
+1. Откройте скачанный `Arten-Board-1.3.dmg`.
 2. Перетащите **Arten Board** в папку «Программы».
 3. Запустите Arten Board из «Программ» или Spotlight.
 
