@@ -16,7 +16,7 @@ Arten Board — минималистичная доска задач для macO
 
 Все данные хранятся локально на твоём Mac.
 
-### [Скачать Arten Board для macOS](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.4/Arten-Board-1.4.dmg)
+### [Скачать Arten Board для macOS](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.4.1/Arten-Board-1.4.1.dmg)
 
 macOS 14 Sonoma или новее · Apple Silicon и Intel · [все версии](https://github.com/Artyuhinad/arten-board-releases/releases)
 
@@ -95,12 +95,30 @@ Arten Board ограничивает количество активных за�
 
 ## Установка
 
-1. [Скачай Arten Board](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.4/Arten-Board-1.4.dmg).
+1. [Скачай Arten Board](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.4.1/Arten-Board-1.4.1.dmg).
 2. Открой загруженный DMG-файл.
 3. Перетащи **Arten Board** в папку «Программы».
 4. Запусти приложение.
 
-Если у тебя версия 1.3, обновись прямо в приложении: «Настройки → Обновления». Задачи и настройки сохранятся.
+Если у тебя версия 1.3 или новее, обновись прямо в приложении: «Настройки → Обновления». Задачи и настройки сохранятся.
+
+<details>
+<summary><b>Нажимаешь «Обновить», и ничего не происходит?</b></summary>
+<br>
+
+В версиях 1.3 и 1.4 окно обновления открывается под доской, и его не видно. В 1.4.1 это исправлено. Перейти на неё можно двумя способами.
+
+**Скачать DMG.** Закрой Arten Board, [скачай 1.4.1](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.4.1/Arten-Board-1.4.1.dmg) и перетащи приложение в «Программы» с заменой.
+
+**Обновиться с клавиатуры.**
+
+1. Открой «Настройки» и нажми кнопку «Обновить».
+2. Подожди 3 секунды и нажми <kbd>Return</kbd>: начнётся загрузка.
+3. Подожди 10–15 секунд и снова нажми <kbd>Return</kbd>: приложение установит обновление и перезапустится.
+
+Задачи и настройки сохранятся в обоих случаях.
+
+</details>
 
 <details>
 <summary><b>macOS не открывает приложение?</b></summary>
@@ -149,7 +167,9 @@ Arten Board ограничивает количество активных за�
 - Знакомство с новыми возможностями после обновления.
 - Новая иконка приложения.
 
-[Полное описание версии 1.4](https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.4) · [История изменений](CHANGELOG.md)
+В 1.4.1 исправлено окно обновления: оно больше не прячется под доской.
+
+[Полное описание версии 1.4](https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.4) · [Версия 1.4.1](https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.4.1) · [История изменений](CHANGELOG.md)
 
 ## Есть идея или нашли ошибку?
 
