@@ -1,5 +1,11 @@
 # История изменений
 
+## [1.4.1] — 2026-12-24
+
+### Fixed
+
+- Окно обновления и системные сообщения открывались под доской, и казалось, что кнопка «Обновить» не работает.
+
 ## [1.4] — 2026-12-24
 
 ### Added
@@ -44,6 +50,7 @@
 - Развёрнутый вид длинных заметок.
 - 10 цветов доски.
 
+[1.4.1]: https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.4.1
 [1.4]: https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.4
 [1.3]: https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.3
 [1.2]: https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.2
