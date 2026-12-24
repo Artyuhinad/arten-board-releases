@@ -3,6 +3,24 @@
     <channel>
         <title>Arten Board</title>
         <item>
+            <title>1.5.1</title>
+            <pubDate>Thu, 24 Dec 2026 21:19:05 +0700</pubDate>
+            <link>https://github.com/Artyuhinad/arten-board-releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.5.1</sparkle:fullReleaseNotesLink>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Arten Board 1.5.1</h2>
+<p><b>Стали стабильнее.</b> Улучшили установку и обновление приложения, чтобы работа с доской была ещё надёжнее.</p>
+<ul>
+  <li><b>Удобная установка.</b> Arten Board подскажет, как правильно установить приложение на Mac.</li>
+  <li><b>Одна доска.</b> При повторном запуске открывается уже работающая доска, сохраняя все изменения.</li>
+  <li><b>Надёжные обновления.</b> Улучшили установку новых версий и добавили понятные подсказки на случай ошибок.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5.1/Arten-Board-1.5.1.dmg" length="6147198" type="application/octet-stream" sparkle:edSignature="js/gIoYVzg4RTPYTIVbiYoJg14h+v+mvn7AGF836noB7ETyU+xbGqgPKgyD1lTwL51fI29E6Cw2BhBBEbYcaBg=="/>
+        </item>
+        <item>
             <title>1.5</title>
             <pubDate>Thu, 24 Dec 2026 17:58:26 +0700</pubDate>
             <link>https://github.com/Artyuhinad/arten-board-releases</link>
@@ -40,26 +58,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.4.1/Arten-Board-1.4.1.dmg" length="4944076" type="application/octet-stream" sparkle:edSignature="TRPEMdAjXEJrdQaVhouKBHnToPYnz7l8avgVYvkqTbX8PWYOId0R6O6cmusExO6h5vxpxe4tfXQykwIvJ0Y9DQ=="/>
-        </item>
-        <item>
-            <title>1.4</title>
-            <pubDate>Thu, 24 Dec 2026 00:37:31 +0700</pubDate>
-            <link>https://github.com/Artyuhinad/arten-board-releases</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.4</sparkle:fullReleaseNotesLink>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Arten Board 1.4</h2>
-<ul>
-  <li><b>Обновлённый дизайн.</b> Новый облик доски, карточек и настроек. Более лёгкий интерфейс и плавные анимации.</li>
-  <li><b>Светлая и тёмная темы.</b> Меняй оформление вручную, по расписанию или синхронизируй его с macOS.</li>
-  <li><b>Постоянные напоминания.</b> Три важных напоминания всегда перед глазами. Они не занимают места в лимите из 10 задач.</li>
-  <li><b>Форматирование текста.</b> Добавляй заголовки, меняй размер текста и выделяй главное в контексте задачи.</li>
-  <li><b>Файловые вложения.</b> Прикрепляй документы, изображения и другие файлы, чтобы все материалы были под рукой.</li>
-  <li><b>Новая иконка.</b> Свой знак в Dock, в шапке доски и в строке меню: человек, стикер и число 10.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.4/Arten-Board-1.4.dmg" length="4951004" type="application/octet-stream" sparkle:edSignature="cBxPVxKS//38qtXgQTJYZGA8E6fDMCYY2jO2K4WfeQ4H2gXlceJZIir7+82e0WkQNl21yi3GxRP8fgIeLX8bCQ=="/>
         </item>
     </channel>
 </rss>
