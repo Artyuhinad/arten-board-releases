@@ -16,7 +16,7 @@ Arten Board — минималистичная доска для macOS. Держ
 
 Все данные хранятся локально на вашем Mac.
 
-### [Скачать Arten Board для macOS](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5/Arten-Board-1.5.dmg)
+### [Скачать Arten Board для macOS](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5.1/Arten-Board-1.5.1.dmg)
 
 macOS 14 Sonoma или новее · Apple Silicon и Intel · [все версии](https://github.com/Artyuhinad/arten-board-releases/releases)
 
@@ -141,14 +141,16 @@ Arten Board загружает картинку, название и иконк�
 
 ## Установка
 
-1. [Скачайте Arten Board](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5/Arten-Board-1.5.dmg).
+1. [Скачайте Arten Board](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5.1/Arten-Board-1.5.1.dmg).
 2. Откройте загруженный DMG-файл.
 3. Перетащите **Arten Board** в папку «Программы».
 4. Запустите приложение.
 
-Если у вас версия 1.4.1, обновитесь прямо в приложении: «Настройки → Обновления». Задачи, файлы и настройки сохранятся.
+Если у вас версия 1.4.1 или 1.5, обновитесь прямо в приложении: «Настройки → Обновления». Задачи, файлы и настройки сохранятся.
 
 С версий 1.3 и 1.4 надёжнее обновиться через DMG: перетащите новую версию в «Программы» с заменой.
+
+Если обновление не устанавливается, закройте Arten Board через ⌘Q, скачайте DMG и замените приложение в «Программах». Данные удалять не нужно.
 
 <details>
 <summary><b>Нажимаете «Обновить», и ничего не происходит?</b></summary>
@@ -156,7 +158,7 @@ Arten Board загружает картинку, название и иконк�
 
 В версиях 1.3 и 1.4 окно обновления открывается под доской, и его не видно. Начиная с 1.4.1 это исправлено. Обновиться можно двумя способами.
 
-**Скачать DMG.** Закройте Arten Board, [скачайте 1.5](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5/Arten-Board-1.5.dmg) и перетащите приложение в «Программы» с заменой.
+**Скачать DMG.** Закройте Arten Board, [скачайте 1.5.1](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5.1/Arten-Board-1.5.1.dmg) и перетащите приложение в «Программы» с заменой.
 
 **Обновиться с клавиатуры.**
 
