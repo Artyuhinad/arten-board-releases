@@ -6,147 +6,174 @@
   <img alt="Иконка Arten Board" src="docs/assets/brand/icon-light.png" width="128" height="128">
 </picture>
 
-# Arten Board
+# ArTen
 
-### The art of enough.
+**Задачи, ссылки и пространство для идей.**
 
-Arten Board — минималистичная доска для macOS. Держите в фокусе до 10 задач, сохраняйте полезные ссылки и открывайте всё важное одним сочетанием клавиш.
+Arten Board — минималистичное приложение для macOS, которое помогает сохранять фокус на важном. Держите перед глазами до 10 задач, организуйте полезные ссылки и визуализируйте идеи на бесконечном холсте.
 
-<sub>Arten Board is a minimalist macOS board for tasks and bookmarks. Focus on up to 10 tasks, organize useful links, and access everything with a single keyboard shortcut.</sub>
+Открывается поверх других приложений одним сочетанием клавиш.
 
-Все данные хранятся локально на вашем Mac.
+<sub>Arten Board is a minimalist workspace for macOS. Manage tasks, organize bookmarks, and sketch ideas on an infinite canvas. Everything you need, one shortcut away.</sub>
 
-### [Скачать Arten Board для macOS](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5.1/Arten-Board-1.5.1.dmg)
+### [Скачать Arten Board для macOS](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.6/Arten-Board-1.6.dmg)
 
-macOS 14 Sonoma или новее · Apple Silicon и Intel · [все версии](https://github.com/Artyuhinad/arten-board-releases/releases)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/v1.5/board-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/screenshots/v1.5/board-light.png">
-  <img alt="Arten Board — основная доска задач" src="docs/assets/screenshots/v1.5/board-light.png">
-</picture>
-
-<br>
+Версия 1.6 · macOS 14 Sonoma или новее · Apple Silicon и Intel · [все версии](https://github.com/Artyuhinad/arten-board-releases/releases)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/v1.5/links-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/screenshots/v1.5/links-quick-access.png">
-  <img alt="Links — закреплённые и недавно открытые сайты" src="docs/assets/screenshots/v1.5/links-quick-access.png">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/hero-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/brand/hero-light.png">
+  <img alt="Arten Board: Tasks, Links и Sketch" src="docs/assets/brand/hero-light.png">
 </picture>
 
 </div>
 
-## Две доски в одном приложении
+## Три пространства в одном приложении
 
-**Tasks** — задачи, на которых вы сосредоточены сейчас. **Links** — сайты, статьи и документы, которые хочется держать под рукой.
+- **Tasks** — задачи, на которых вы сосредоточены сейчас.
+- **Links** — сайты, статьи и документы, которые хочется держать под рукой.
+- **Sketch** — бесконечный холст для набросков и схем.
 
-Переключатель находится в шапке, рядом с логотипом. Работают и сочетания <kbd>⌘ 1</kbd> и <kbd>⌘ 2</kbd>. У каждой доски своё содержимое: ссылки не занимают места среди десяти задач.
+Tasks и Links переключаются в шапке, рядом с логотипом. Sketch открывается кнопкой справа или прямо из карточки задачи.
 
-## Почему только 10 задач?
+## Tasks
 
-Когда задач становится слишком много, сложнее понять, какие из них действительно важны.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/v1.6/board-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/screenshots/v1.6/board-light.png">
+  <img alt="Основная доска задач с круглым индикатором внизу слева" src="docs/assets/screenshots/v1.6/board-light.png">
+</picture>
 
-Arten Board ограничивает количество активных задач десятью. Чтобы добавить новую задачу в фокус, нужно завершить или отложить одну из текущих. Остальные можно сохранить в бэклоге и вернуться к ним позже.
+- До 10 активных задач. Индикатор внизу показывает, сколько места осталось.
+- Backlog для остальных задач.
+- Цветные карточки: по сетке или в свободном порядке.
+- История завершённых задач.
+- Три важных напоминания внизу доски.
+- Форматированные заметки.
+- Вложения: документы, изображения, архивы.
+- Связанные скетчи.
 
-## Tasks: задачи в фокусе
+**Почему только 10 задач?** Когда задач слишком много, сложно понять, какие из них важны. Чтобы взять новую, завершите или отложите одну из текущих.
 
-### Всегда под рукой
+### Backlog
 
-Доска открывается поверх других окон по глобальному сочетанию клавиш. Посмотрите на задачи, скройте доску и вернитесь туда, где работали.
+Перетащите карточку на доску, когда придёт её время, или уберите обратно.
 
-<img alt="Доска появляется поверх рабочего окна и скрывается" src="docs/assets/demos/v1.5/quick-access.gif">
+<img alt="Карточка переносится из бэклога на доску, другая возвращается в бэклог" src="docs/assets/demos/v1.6/backlog-drag-drop.gif">
 
-### Бэклог
+### Скетч внутри задачи
 
-Место для всего, что важно, но не сейчас. Перетащите карточку на доску, когда придёт её время, или уберите обратно.
+В карточке рядом с заметками и файлами хранится рисунок. Его можно открыть и продолжить в любой момент.
 
-<img alt="Карточка переносится из бэклога на доску, другая возвращается в бэклог" src="docs/assets/demos/v1.5/backlog-drag-drop.gif">
+<img alt="Раскрытая карточка с заметками и превью скетча" src="docs/assets/screenshots/v1.6/expanded-card.png">
 
-### Заметки и файлы
+## Links
 
-У каждой задачи есть контекст с заголовками, выделением и ссылками. Рядом хранятся документы, изображения и архивы.
+<img alt="Links — закреплённые и недавно открытые сайты" src="docs/assets/screenshots/v1.6/links-quick-access.png">
 
-<img alt="Раскрытая карточка с оформленным текстом и файлами" src="docs/assets/screenshots/v1.5/expanded-card.png">
+- Визуальные закладки: картинка, название и иконка сайта.
+- Категории и подкатегории.
+- До 10 закреплённых сайтов.
+- До 10 недавних переходов. В истории только переходы из Arten Board: историю браузера приложение не читает.
+- Поиск.
+- Добавление ссылок перетаскиванием из браузера.
 
-### Постоянные напоминания
+<img alt="Категория с сеткой ссылок и списком папок слева" src="docs/assets/screenshots/v1.6/links-category.png">
 
-Три мысли или принципа всегда внизу доски. Они не занимают места среди десяти задач и остаются после очистки доски.
+## Sketch
 
-<img alt="Три напоминания в нижней части доски" src="docs/assets/screenshots/v1.5/reminders.png">
+<img alt="Схема пути пользователя: стикеры разной формы, стрелки и подписи" src="docs/assets/screenshots/v1.6/sketch-process.png">
 
-## Links: полезные ссылки
+- Бесконечный холст.
+- Свободное рисование: карандаш, кисть, маркер и ластик.
+- Стикеры, фигуры и соединители. Стрелки следуют за объектами.
+- Текст и изображения.
+- Слои и фреймы.
+- Многостраничные документы.
+- Библиотека скетчей.
+- Автосохранение.
+- Связь с задачами.
+- Экспорт в PNG и PDF.
 
-### Папки и подпапки
+### От идеи к задаче
 
-Разложите ссылки по проектам и темам. Структуру можно менять в любой момент: папки и ссылки перетаскиваются.
+Плюсик рядом со стикером добавляет следующий и сразу соединяет их стрелкой. Готовую схему можно превратить в задачу.
 
-<img alt="Категория с сеткой ссылок и списком папок слева" src="docs/assets/screenshots/v1.5/links-category.png">
+<img alt="Два клика по плюсику собирают схему, затем из неё создаётся задача с превью" src="docs/assets/demos/v1.6/sketch-to-task.gif">
 
-### Визуальные превью
+### Фреймы и группы
 
-Arten Board загружает картинку, название и иконку сайта. Нужную страницу легко узнать по виду. Название и превью можно изменить.
+<img alt="Планирование продукта: три фрейма с цветными группами идей и пометками от руки" src="docs/assets/screenshots/v1.6/sketch-frames.png">
 
-### Быстрый доступ
+## Общие возможности
 
-До 10 закреплённых сайтов и 10 недавно открытых страниц на одном экране. В истории только переходы из Arten Board: историю браузера приложение не читает.
+- Глобальная горячая клавиша.
+- Работа поверх окон.
+- Значок в строке меню.
+- Автозапуск.
+- Светлая и тёмная тема, десять тонов доски.
+- Автоматическое переключение оформления: по расписанию или вместе с macOS.
+- Локальное хранение данных.
+- Обновления прямо в приложении.
 
-### Добавление перетаскиванием
+<img alt="Доска появляется поверх рабочего окна и скрывается" src="docs/assets/demos/v1.6/quick-access.gif">
 
-Перетащите ссылку из адресной строки браузера на доску или сразу в нужную папку. Карточка создастся сама.
-
-## Внешний вид и обновления
-
-### Светлая и тёмная темы
-
-Переключайте тему вручную, по расписанию или вместе с macOS. У доски десять тонов, у каждого свой дневной и ночной вариант.
-
-<img alt="Настройки оформления: темы, расписание и тон доски" src="docs/assets/screenshots/v1.5/appearance.png">
-
-### И ещё
-
-- **Свободное размещение.** Располагайте стикеры как удобно или выравнивайте по сетке.
-- **История.** Возвращайтесь к завершённым задачам и восстанавливайте их.
-- **Цвета.** Пять цветов стикеров.
-- **Обновления.** Новые версии устанавливаются прямо из приложения.
+<img alt="Настройки оформления: темы, расписание и тон доски" src="docs/assets/screenshots/v1.6/appearance.png">
 
 <details>
 <summary><b>Больше скриншотов</b></summary>
 <br>
 
+**Sketch, тёмная тема**
+
+<img alt="Схема на тёмном холсте" src="docs/assets/screenshots/v1.6/sketch-dark.png">
+
+**Стикеры и соединители**
+
+<img alt="Выбранный стикер, его соединители и панель оформления" src="docs/assets/screenshots/v1.6/sketch-connectors.png">
+
+**Библиотека скетчей**
+
+<img alt="Библиотека скетчей слева от холста" src="docs/assets/screenshots/v1.6/sketch-library.png">
+
+**Backlog**
+
+<img alt="Открытый бэклог рядом с доской" src="docs/assets/screenshots/v1.6/backlog.png">
+
 **Свободное размещение**
 
-<img alt="Стикеры свободно расположены на доске" src="docs/assets/screenshots/v1.5/free-layout.png">
+<img alt="Стикеры свободно расположены на доске" src="docs/assets/screenshots/v1.6/free-layout.png">
 
 **История задач**
 
-<img alt="История завершённых задач по датам" src="docs/assets/screenshots/v1.5/history.png">
+<img alt="История завершённых задач по датам" src="docs/assets/screenshots/v1.6/history.png">
 
 **Подпапки в Links**
 
-<img alt="Папка с подпапками и ссылками" src="docs/assets/screenshots/v1.5/links-folders.png">
+<img alt="Папка с подпапками и ссылками" src="docs/assets/screenshots/v1.6/links-folders.png">
 
 **Links, тёмная тема**
 
-<img alt="Быстрый доступ к ссылкам в тёмной теме" src="docs/assets/screenshots/v1.5/links-dark.png">
+<img alt="Быстрый доступ к ссылкам в тёмной теме" src="docs/assets/screenshots/v1.6/links-dark.png">
 
 **Первый запуск**
 
-<img alt="Пустая доска с подсказками" src="docs/assets/screenshots/v1.5/empty-state.png">
+<img alt="Пустая доска с подсказками" src="docs/assets/screenshots/v1.6/empty-state.png">
 
-<img alt="Пустой раздел Links с подсказками" src="docs/assets/screenshots/v1.5/links-empty-state.png">
+<img alt="Пустой раздел Links с подсказками" src="docs/assets/screenshots/v1.6/links-empty-state.png">
 
-Видео: [раскрытие карточки](docs/assets/demos/v1.5/card-context.mp4) · [переключение темы](docs/assets/demos/v1.5/theme-switch.mp4)
+Видео: [от скетча к задаче](docs/assets/demos/v1.6/sketch-to-task.mp4) · [раскрытие карточки](docs/assets/demos/v1.6/card-context.mp4) · [переключение темы](docs/assets/demos/v1.6/theme-switch.mp4)
 
 </details>
 
 ## Установка
 
-1. [Скачайте Arten Board](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5.1/Arten-Board-1.5.1.dmg).
+1. [Скачайте Arten Board](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.6/Arten-Board-1.6.dmg).
 2. Откройте загруженный DMG-файл.
 3. Перетащите **Arten Board** в папку «Программы».
 4. Запустите приложение.
 
-Если у вас версия 1.4.1 или 1.5, обновитесь прямо в приложении: «Настройки → Обновления». Задачи, файлы и настройки сохранятся.
+Если у вас версия 1.4.1 или новее, обновитесь прямо в приложении: «Настройки → Обновления». Задачи, ссылки, файлы и настройки сохранятся.
 
 С версий 1.3 и 1.4 надёжнее обновиться через DMG: перетащите новую версию в «Программы» с заменой.
 
@@ -158,7 +185,7 @@ Arten Board загружает картинку, название и иконк�
 
 В версиях 1.3 и 1.4 окно обновления открывается под доской, и его не видно. Начиная с 1.4.1 это исправлено. Обновиться можно двумя способами.
 
-**Скачать DMG.** Закройте Arten Board, [скачайте 1.5.1](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.5.1/Arten-Board-1.5.1.dmg) и перетащите приложение в «Программы» с заменой.
+**Скачать DMG.** Закройте Arten Board, [скачайте 1.6](https://github.com/Artyuhinad/arten-board-releases/releases/download/v1.6/Arten-Board-1.6.dmg) и перетащите приложение в «Программы» с заменой.
 
 **Обновиться с клавиатуры.**
 
@@ -190,8 +217,8 @@ Arten Board загружает картинку, название и иконк�
 |---|---|
 | Открыть или скрыть доску | <kbd>⌃ Control</kbd> + <kbd>Tab</kbd> |
 | Перейти в Tasks или Links | <kbd>⌘ Command</kbd> + <kbd>1</kbd> / <kbd>2</kbd> |
-| Создать задачу или ссылку | <kbd>⌘ Command</kbd> + <kbd>N</kbd> |
-| Открыть бэклог или список папок | <kbd>⌘ Command</kbd> + <kbd>B</kbd> |
+| Создать задачу, ссылку или скетч | <kbd>⌘ Command</kbd> + <kbd>N</kbd> |
+| Открыть бэклог, список папок или библиотеку скетчей | <kbd>⌘ Command</kbd> + <kbd>B</kbd> |
 | Открыть историю | <kbd>⌘ Command</kbd> + <kbd>Y</kbd> |
 | Вернуться назад или скрыть доску | <kbd>Esc</kbd> |
 | Жирный, курсив, подчёркивание в контексте | <kbd>⌘ Command</kbd> + <kbd>B</kbd> / <kbd>I</kbd> / <kbd>U</kbd> |
@@ -203,22 +230,26 @@ Arten Board загружает картинку, название и иконк�
 
 - Без регистрации.
 - Без обязательного подключения к интернету.
-- Задачи, заметки, файлы и ссылки хранятся локально.
+- Задачи, заметки, файлы, ссылки и скетчи хранятся локально.
 - Без обязательной облачной синхронизации.
 
 Интернет нужен, чтобы загружать обновления и превью сохранённых сайтов. За превью Arten Board обращается напрямую к сайту, который вы добавили.
 
-## Что нового в версии 1.5
+## Что нового в версии 1.6
 
-- Links — отдельная доска для ссылок.
-- Папки и подпапки.
-- Визуальные превью сайтов.
-- До 10 закреплённых и 10 недавно открытых страниц.
-- Добавление ссылок перетаскиванием из браузера.
-- Обновлённый стартовый экран.
+- Sketch — бесконечный холст для набросков и схем.
+- Скетчи внутри задач и библиотека черновиков.
+- Экспорт в PNG и PDF.
+- Больше места в шапке, круглый индикатор задач внизу.
+- Обновлённые подсказки на пустых досках.
 
-[Полное описание версии 1.5](https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.5) · [История изменений](CHANGELOG.md)
+[Полное описание версии 1.6](https://github.com/Artyuhinad/arten-board-releases/releases/tag/v1.6) · [История изменений](CHANGELOG.md)
 
 ## Есть идея или нашли ошибку?
 
 Предложить улучшение или сообщить о проблеме можно через [GitHub Issues](https://github.com/Artyuhinad/arten-board-releases/issues).
+
+## Сторонние компоненты
+
+- Шрифт [Inter](https://rsms.me/inter/) — лицензия [SIL Open Font License 1.1](https://openfontlicense.org). Шрифт встроен в приложение без изменений, текст лицензии лежит рядом с ним.
+- [Sparkle](https://sparkle-project.org) — обновления приложения, лицензия MIT.
